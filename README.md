@@ -1,3 +1,5 @@
+![A teal pixel-art robot following a trail of gold pellets through an arcade maze](./assets/arcade-banner.webp)
+
 # Hi, I’m Widya Yasa.
 
 **Software engineer · Bali, Indonesia**
